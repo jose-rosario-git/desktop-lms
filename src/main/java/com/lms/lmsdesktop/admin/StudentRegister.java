@@ -24,6 +24,7 @@ public class StudentRegister extends Application {
 
         // Set up the scene and show the stage
         Scene scene = new Scene(root);
+        primaryStage.setResizable(false);
 
 //        // Add the CSS file to the scene
 //        URL cssUrl = getClass().getResource("css/AdminLanding.css");
